@@ -170,7 +170,7 @@
 \end{frame}
 
 % --------------------------------------------------------------- 9
-\begin{frame}{GPUStack existed}
+\begin{frame}{GPUStack}
   \begin{itemize}\setlength\itemsep{0.8em}
     \item Initially, the only feasible option seemed to be a subscription (contract, research data leaving the university).
     \item Then we learned about \key{gpustack.unibe.ch}
@@ -273,21 +273,21 @@
     \node[box] (browser) at ( 0,0) {Browser};
     \node[box] (server)  at ( 5,0) {Web Server};
     \node[ext] (storage) at (10,0) {Research\\storage};
-    \node[ext] (ubelix)  at (15,0) {Ubelix};
+    \node[ext] (ubelix)  at (15,0) {UBELIX};
 
     % browser <-> server
     \draw[vid] ([yshift= 5mm]browser.east) -- node[lbl]{video}   ([yshift= 5mm]server.west);
     \draw[vid] ([yshift=-2mm]server.west)  -- node[lbl]{video}   ([yshift=-2mm]browser.east);
-    \draw[spl] ([yshift=-7mm]server.west)  -- node[lbl]{3dSplat} ([yshift=-7mm]browser.east);
+    \draw[spl] ([yshift=-7mm]server.west)  -- node[lbl]{3D Model} ([yshift=-7mm]browser.east);
 
     % server <-> research storage
     \draw[vid] ([yshift= 5mm]server.east)  -- node[lbl]{video}   ([yshift= 5mm]storage.west);
     \draw[vid] ([yshift=-2mm]storage.west) -- node[lbl]{video}   ([yshift=-2mm]server.east);
-    \draw[spl] ([yshift=-7mm]storage.west) -- node[lbl]{3dSplat} ([yshift=-7mm]server.east);
+    \draw[spl] ([yshift=-7mm]storage.west) -- node[lbl]{3D Model} ([yshift=-7mm]server.east);
 
     % research storage <-> Ubelix
     \draw[vid] ([yshift= 5mm]storage.east) -- node[lbl]{video}   ([yshift= 5mm]ubelix.west);
-    \draw[spl] ([yshift=-2mm]ubelix.west)  -- node[lbl]{3dSplat} ([yshift=-2mm]storage.east);
+    \draw[spl] ([yshift=-2mm]ubelix.west)  -- node[lbl]{3D Model} ([yshift=-2mm]storage.east);
   \end{tikzpicture}}
   \end{center}
 \end{frame}
@@ -382,7 +382,7 @@
 % --------------------------------------------------------------- 17
 \begin{frame}{The script for the UBELIX job}
   \begin{itemize}\setlength\itemsep{0.8em}
-    \item The script on UBELIX that turns a video into a 3D splat is written and maintained by the project team
+    \item The script on UBELIX that turns a video into a 3D model is written and maintained by the project team
     \item Our responsability is to place the video data where the script expects it
     \item When the script changes, we (ideally) don't have to change anything
   \end{itemize}
